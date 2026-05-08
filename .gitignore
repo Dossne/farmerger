@@ -1,8 +1,11 @@
 [Ll]ibrary/
 [Tt]emp/
+[Tt]mp/
+.utmp/
 [Oo]bj/
 [Bb]uild/
 [Bb]uilds/
+[Oo]utput/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
 [Mm]emoryCaptures/
